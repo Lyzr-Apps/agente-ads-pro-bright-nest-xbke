@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "meta_ads_strategist",
+      "type": "Agent",
+      "label": "Meta Ads Strategist Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Strategy Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "meta_ads_strategist"
+    },
+    {
+      "source": "meta_ads_strategist",
+      "target": "output_node"
+    }
+  ],
+  "agents": {
+    "meta_ads_strategist": {
+      "id": "69a4ca74bda11ef6b419ebc4",
+      "name": "Meta Ads Strategist Agent",
+      "type": "single",
+      "has_kb": true,
+      "rag_id": "69a4ca60f572c99c0ffc04dc"
+    }
+  }
+}

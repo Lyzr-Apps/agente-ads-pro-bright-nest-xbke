@@ -1,0 +1,19 @@
+{
+  "agent_name": "Meta Ads Strategist Agent",
+  "agent_id": "69a4ca74bda11ef6b419ebc4",
+  "agent_type": "text",
+  "accessor": "text",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "69a4ca60f572c99c0ffc04dc",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "response": {
+        "type": "string",
+        "description": "The complete strategic response in markdown format"
+      }
+    },
+    "required": ["response"]
+  }
+}

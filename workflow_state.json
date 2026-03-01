@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "meta_ads_strategist": {
+      "agent_id": "69a4ca74bda11ef6b419ebc4",
+      "name": "Meta Ads Strategist Agent",
+      "rag_id": "69a4ca60f572c99c0ffc04dc"
+    }
+  }
+}

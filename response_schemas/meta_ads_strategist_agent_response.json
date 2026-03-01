@@ -1,0 +1,14 @@
+{
+  "agent_name": "Meta Ads Strategist Agent",
+  "agent_id": "69a4ca74bda11ef6b419ebc4",
+  "description": "Expert Meta Ads consultant that leverages the complete 2025 manual to help users build campaign structures, generate copy by funnel temperature, create naming conventions, plan budgets, define audience matrices, and provide KPI optimization guidance. Maintains conversational context for iterative strategy building.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The complete strategic response in markdown format"
+  }
+}
